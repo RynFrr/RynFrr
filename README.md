@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**RynFrr/RynFrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! My name is Ryan. I'm an undergraduate student in the field of Information Technology, currently exploring and developing my skills in programming, software development, and problem solving.
 
-Here are some ideas to get you started:
+I'm passionate about learning new technologies and continuously improving my abilities through academic projects and personal practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Focus
+- Learning programming (C++, algorithms, data structures)
+- Building simple projects to strengthen fundamentals
+- Exploring software development concepts
+
+## 🔧 Tools & Technologies
+- Programming Language: C++ & C
+- Code Editor: Visual Studio Code
+- Version Control: Git & GitHub
+
+## 🎯 Aspiring
+Aspiring Software Engineer and Game Developer who is passionate about building efficient systems and interactive experiences.
+
+## 🎉 Fun Fact
+- I love playing games
+- Curious about game development
+- Sometimes stuck, but always trying again
+
+Thanks for visiting my profile!
